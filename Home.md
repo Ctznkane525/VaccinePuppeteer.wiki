@@ -1,9 +1,8 @@
 Welcome to the VaccinePuppeteer wiki!
 
 This application is intended to scan and check for vaccine availability.  It currently supports:
-1.  CVS - Checks for any availability in your state.
-2.  Walgreens - Checks for availability based on your zip code.
-3.  RiteAid - Checks for availability based on your zip code.
+1.  CVS - Checks for availability based on your zip code.
+2.  RiteAid - Checks for availability based on your zip code.
 
 If a match is found, it makes a sound on the computer.  It can be setup to check every number of minutes where the number of minutes is in the configuration file.
 
